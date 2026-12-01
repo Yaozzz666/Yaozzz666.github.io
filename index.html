@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="张耀的个人网站：简历、早报、读书与随笔。"><meta name="theme-color" content="#f5f7ff"><title>张耀 · 个人网站</title><script>try{if(localStorage.getItem("yao-site-theme")==="night"){document.documentElement.dataset.theme="night";document.querySelector('meta[name="theme-color"]').content="#11182c"}}catch{}</script><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./play.css"><link rel="stylesheet" href="./books.css"><link rel="stylesheet" href="./camera.css"><script defer src="./app.js"></script><script defer src="./books.js"></script><script defer src="./camera.js"></script></head>
+<body><div class="opening" id="opening" hidden>
+ <div class="opening-wind" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <div class="opening-center"><p class="opening-kicker">YAO ZHANG <span aria-hidden="true">/</span> PERSONAL SITE</p><p class="opening-greeting" role="img" aria-label="你好，我是张耀。"><span aria-hidden="true"><span class="wind-letter" style="--i:0;--lift:-18px;--tilt:-12deg"><span>你</span></span><span class="wind-letter" style="--i:1;--lift:-30px;--tilt:13deg"><span>好</span></span><span class="wind-letter" style="--i:2;--lift:7px;--tilt:20deg"><span>，</span></span><span class="wind-letter" style="--i:3;--lift:-44px;--tilt:-6deg"><span>我</span></span><span class="wind-letter" style="--i:4;--lift:-10px;--tilt:15deg"><span>是</span></span><span class="wind-letter" style="--i:5;--lift:-29px;--tilt:-17deg"><span>张</span></span><span class="wind-letter" style="--i:6;--lift:5px;--tilt:9deg"><span>耀</span></span><span class="wind-letter" style="--i:7;--lift:-24px;--tilt:24deg"><span>。</span></span></span></p></div>
+ <button type="button" class="opening-skip" id="opening-skip">跳过开场</button>
+</div><a class="skip" href="#main">跳到正文</a>
+<header class="top shell"><a class="brand" href="./"><span>张耀</span><span class="brand-en">YAO ZHANG</span></a><nav aria-label="主导航"><a href="#cv">简历</a><a href="#brief">早报</a><a href="#books">读书</a><a href="#essays">随笔</a><a href="#play">游乐场</a></nav></header>
+<main id="main" class="shell" tabindex="-1">
+<section class="hero" aria-label="个人简介">
+<div class="hello"><p class="meta"><span class="asterisk">✳</span> SHANGHAI, CHINA</p><h1>研究之外，<br><span>还有日常。</span></h1><p class="lead">在上海交大读研，研究压缩和增强。这里有我的简历、每天读到的论文和新闻，也留几页给课题之外的想法。</p><div class="hero-links"><a class="jump" href="#brief">翻翻早报</a><a class="jump secondary" href="#cv">关于我</a></div></div>
+<div class="scene" id="scene" role="group" aria-label="上海陆家嘴窗景，有东方明珠、金茂大厦、上海环球金融中心和上海中心大厦">
+  <div class="scene-top">
+    <span>窗边 <span class="window-english" lang="en">/ BY THE WINDOW</span></span>
+    <button id="light" type="button" aria-pressed="false" aria-label="全站夜间模式" title="切换全站昼夜"><span id="light-icon" aria-hidden="true">☀</span><span id="light-label">切到夜景</span></button>
+  </div>
+  <div class="window-view">
+  <svg class="landscape" viewBox="0 0 720 420" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="var(--sky-top)"/><stop offset=".6" stop-color="var(--sky-mid)"/><stop offset="1" stop-color="var(--sky-low)"/>
+      </linearGradient>
+      <linearGradient id="water" x2=".17" y2="1">
+        <stop stop-color="var(--water-nearbank)"/><stop offset="1" stop-color="var(--water-deep)"/>
+      </linearGradient>
+      <linearGradient id="glass" x2="1" y2=".1">
+        <stop stop-color="var(--glass-light)"/><stop offset=".45" stop-color="var(--glass)"/><stop offset="1" stop-color="var(--glass-dark)"/>
+      </linearGradient>
+      <radialGradient id="pearl" cx=".32" cy=".27" r=".84">
+        <stop stop-color="var(--pearl-glint)"/><stop offset=".52" stop-color="var(--pearl-red)"/><stop offset="1" stop-color="var(--pearl-deep)"/>
+      </radialGradient>
+      <radialGradient id="upper-pearl" href="#pearl">
+        <stop stop-color="var(--pearl-glint)"/><stop offset=".52" stop-color="var(--upper-deck-light)"/><stop offset="1" stop-color="var(--pearl-deep)"/>
+      </radialGradient>
+      <pattern id="lit-windows" width="11" height="10" patternUnits="userSpaceOnUse">
+        <path d="M2 3h3m2 4h1" stroke="var(--pane)" stroke-width="1.6"/>
+      </pattern>
+      <pattern id="floors" width="6" height="6" patternUnits="userSpaceOnUse">
+        <path d="M0 1h6" stroke="var(--pane)" stroke-width=".9"/>
+      </pattern>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r=".55" fill="var(--ink-dot)"/>
+      </pattern>
+      <path id="terraces" d="M453 289v-64h5v-19h5v-20h5v-17h4v-16h4v-15h4v-12l4-9 4 9v12h4v15h4v16h4v17h5v20h5v19h5v64z"/>
+      <path id="twist-shell" d="M529 290c0-66 5-123 8-174l5-65q0-14 10-21 8-4 16 0 10 7 10 21l5 65c3 51 8 108 8 174z"/>
+      <clipPath id="twist"><use href="#twist-shell"/></clipPath>
+      <pattern id="office" width="17" height="14" patternUnits="userSpaceOnUse">
+        <path d="M1 2h3m2 0h2m5 0h2M1 8h2m6 0h4" fill="none" stroke="color-mix(in srgb, var(--jinmao-light) 48%, #fff0d4)" stroke-width="1.6"/>
+        <path d="M5 5h2m6 7h2" stroke="color-mix(in srgb, var(--financial-light) 58%, #f5f7ff)" stroke-width="1.4"/>
+      </pattern>
+      <pattern id="river-ripples" width="53" height="15" patternUnits="userSpaceOnUse">
+        <path d="M0 1h20m6 1h16m-34 4h24m6 0h15M1 11h11m5 0h26" fill="none" stroke="white" stroke-width="2.5"/>
+      </pattern>
+      <mask id="broken-light"><rect x="0" y="295" width="720" height="110" fill="url(#river-ripples)"/></mask>
+      <linearGradient id="fade-water" x2="0" y2="1">
+        <stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".04"/>
+      </linearGradient>
+      <mask id="reflection-depth"><rect x="0" y="295" width="720" height="100" fill="url(#fade-water)"/></mask>
+      <radialGradient id="city-glow"><stop stop-color="#fb879e" stop-opacity=".48"/><stop offset="1" stop-color="#6953df" stop-opacity="0"/></radialGradient>
+      <filter id="lamp-halo" x="-.4" y="-.4" width="1.8" height="1.8">
+        <feGaussianBlur stdDeviation="2.5"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <!-- The same observation-deck geometry is used at three scales. -->
+      <g id="observation-deck">
+        <circle r="20" fill="var(--deck-paint, url(#pearl))" stroke="var(--pearl-deep)" stroke-width="1"/>
+        <g fill="none" stroke="var(--facet)" stroke-width=".65">
+          <ellipse rx="12.8" ry="19.5"/><ellipse rx="5" ry="19.5"/>
+          <path d="M-15-13q15 5 30 0m-34 6q19 6 38 0m-38 13q19 6 38 0m-34 7q15 4 30 0"/>
+          <path d="m-15-13 8 9 7-7 7 7 8-9m-32 23 9-7 8 9 8-9 9 7" opacity=".8"/>
+        </g>
+        <path d="M-19.8-3q19.8 5 39.6 0v5.4q-19.8 4.8-39.6 0z" fill="var(--deck-glass)"/>
+        <path d="M-19.8-3q19.8 5 39.6 0m-39.6 5.4q19.8 4.8 39.6 0" fill="none" stroke="var(--pearl-band)" stroke-width="1.35"/>
+        <path d="M-16-1v3m5-2.3v3m5-2.5v3m6-2.7v3m6-3v2.7m5-3.2v3m5-3.7v3" fill="none" stroke="var(--pearl-band)" stroke-width=".85"/>
+      </g>
+      <g id="bank-blocks"><path d="M0 252h12v-14h19v17h10v-39l8-6 8 6v32h9v-20h23v27h13v-47h9v-5h12v41h12v-27h19v23h13v-35h15v45h12v-41h19v31h9v-25h12v23h16v-32h24v33h11v-16h17v26h14v-48h17v41h15v-24h24v35h13v-28h19v17h13v-36h17v27h9v-17h25v36h18v-27h15v-15h21v37h14v-23h17v33h12v-35h18v24h13v-32h21v25h14v-18h22v16h13v-40h18v31h12v-20h20v20h15v58H0z"/></g>
+      <g id="quayside"><path d="M0 284v-21h11v-7h16v28h6v-33h26v33h8v-23h31v23h9v-18h14v-11h22v29h9v-14h39v14h9v-30h19v-6h8v36h15v-22h21v22h13v-32h26v32h12v-22h31v22h9v-15h18v-8h13v23h10v-17h33v17h13v-22h19v22h11v-31h16v31h16v-20h26v20h12v-10h52v10h12v-28h17v28h8v-39h22v39h12v-17h32v17h8v-28h24v28h18v8H0z"/></g>
+    </defs>
+
+    <rect width="720" height="420" fill="url(#sky)"/>
+    <g class="night-sky" fill="#ffeccd">
+      <path d="m66 42 1 4 4 1-4 1-1 4-1-4-4-1 4-1zM329 57l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+      <circle cx="188" cy="32" r="1.2"/><circle cx="290" cy="98" r="1"/><circle cx="481" cy="25" r="1.2"/><circle cx="652" cy="81" r="1.4"/><circle cx="40" cy="121" r="1.1"/><circle cx="382" cy="27" r="1"/>
+    </g>
+    <g class="day-sky">
+      <circle cx="110" cy="95" r="40" fill="none" stroke="#ffefbd" opacity=".48"/>
+      <circle cx="110" cy="95" r="34" fill="#fff0bc"/>
+    </g>
+    <path class="night-sky" d="M115 65a30 30 0 1 0 23 45 28 28 0 0 1-23-45z" fill="#ffeabc"/>
+
+    <g class="day-only sky-cloud cloud-west" fill="var(--cloud)">
+      <path d="M-30 164c20-2 31-5 45-5 12-1 16-7 32-6 10 1 17 6 26 5 15-2 18 3 38 4-31 5-95 5-141 2zM23 172c27-4 48-5 75-3 9 1 17 0 24 2-34 3-67 4-99 1z"/>
+      <path d="M282 89c20-2 34-4 45-8 19-8 28-6 42-2 8 2 21 0 36 3-32 0-47 3-66 6-17 2-37 3-57 1z" opacity=".73"/>
+    </g>
+    <g class="day-only sky-cloud cloud-east" fill="var(--cloud)" opacity=".75">
+      <path d="M604 125c21-2 27-7 43-7 16 0 28 2 40-2 15-5 29-6 51-3v8c-42 0-84 9-134 4z"/>
+    </g>
+    <g class="day-only gulls" fill="none" stroke="var(--bird)" stroke-linecap="round" stroke-width="1.4">
+      <path d="M158 129q4-1 7 3 1-5 6-7m10-2q3-1 5 2 1-3 4-4"/>
+    </g>
+
+    <g class="day-only sky-cloud" fill="#fffbeb" opacity=".91">
+      <path d="M259 104c4-5 10-7 18-7 2-9 11-14 19-12 4-12 19-16 29-9 5 4 6 8 7 12 10-3 19 1 23 8 9-2 16 2 22 6-33 3-72 3-118 2z"/>
+      <path d="M604 154c5-6 12-8 19-7 4-11 18-15 26-9 4 3 6 6 8 10 11-4 21-2 28 5-25 3-52 3-81 1z"/>
+    </g>
+    <g class="night-only">
+      <ellipse cx="450" cy="272" rx="340" ry="133" fill="url(#city-glow)"/>
+      <path d="M8 165q37-11 62-4t54 1q-41 8-72 3t-44 0z" fill="#7a7ca7" opacity=".32"/>
+    </g>
+
+    <!-- Four towers seen across the Huangpu, with a shared riverbank baseline. -->
+    <use href="#bank-blocks" fill="var(--distant)"/>
+    <g id="pearl-tower">
+      <!-- Mast, decks, columns and footing share the vertical axis x=226. -->
+      <path d="M226 38v68" stroke="var(--pearl-frame)" stroke-width="1.8"/>
+      <path d="M226 48v26" stroke="#c3776b" stroke-dasharray="5 3" stroke-width="2.4"/>
+      <path d="M223 137V95l2-20h2l2 20v42z" fill="var(--pearl-frame)"/>
+      <path d="M226 99v35" stroke="var(--rim)" stroke-width="1.3"/>
+      <g stroke="var(--pearl-frame)" fill="none">
+        <path d="M218 144v138m8-138v138m8-138v138" stroke-width="4.7"/>
+        <path d="m218 236-26 52m34-52v52m8-52 26 52" stroke-width="6"/>
+      </g>
+      <path d="M217 147v121m8-121v127m8-127v121m-17-26-22 44m40-44 22 44" fill="none" stroke="var(--rim)" stroke-width="1.15"/>
+      <g fill="var(--pearl-red)" stroke="var(--pearl-band)" stroke-width=".8">
+        <ellipse cx="226" cy="168" rx="5.2" ry="3"/><ellipse cx="226" cy="177" rx="5.2" ry="3"/>
+        <ellipse cx="226" cy="186" rx="5.2" ry="3"/><ellipse cx="226" cy="195" rx="5.2" ry="3"/>
+        <ellipse cx="226" cy="204" rx="5.2" ry="3"/>
+      </g>
+      <use href="#observation-deck" transform="translate(226 91) scale(.32)"/>
+      <use class="upper-deck" href="#observation-deck" transform="translate(226 143) scale(.84)"/>
+      <use href="#observation-deck" transform="translate(226 231) scale(1.28)"/>
+      <g class="night-only landmark-lamps" fill="none" stroke-linecap="round" filter="url(#lamp-halo)">
+        <path d="M226 39v43m-1 20v23" stroke="#fff0d6" stroke-width="1.7"/>
+        <path d="M218 161v44m16-44v44m-19 50-15 29m37-29 15 29" stroke="var(--pearl-light)" stroke-width="1.8"/>
+        <path d="M210 142q16 4 32 0m-40 88q24 6 48 0" stroke="var(--pearl-band)" stroke-width="2.5"/>
+        <circle cx="226" cy="38" r="1.7" fill="#ffb99f" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- The crown and base of each tower are centered on the same axis. -->
+    <g id="financial-center">
+      <path fill="url(#glass)" fill-rule="evenodd" d="M401 289V87h42v202zM408 94l5 19h18l5-19z"/>
+      <path d="M401 119h42v170h-42z" fill="url(#floors)" opacity=".63"/>
+      <path d="M402 89l11 28h18l11-28m-39 198 19-115 19 115" fill="none" stroke="var(--rim)" stroke-width="1.4"/>
+      <g class="night-only landmark-lamps">
+        <path d="M404 122h36v162h-36z" fill="var(--financial-light)" opacity=".22"/>
+        <path d="M404 122h36v162h-36z" fill="url(#office)"/>
+        <path d="M402 285V88h40v197m-35-191 6 20h18l6-20" fill="none" stroke="var(--financial-light)" stroke-width="1.9" filter="url(#lamp-halo)"/>
+      </g>
+    </g>
+    <g id="jin-mao">
+      <path d="M484 122v-19" stroke="var(--rim)" stroke-width="2"/>
+      <use href="#terraces" fill="url(#glass)"/>
+      <use href="#terraces" fill="url(#floors)" opacity=".8"/>
+      <path d="M484 127v159m-12-110v110m24-110v110m-33-64v64m42-64v64" stroke="var(--rim)" fill="none"/>
+      <g class="night-only landmark-lamps">
+        <use href="#terraces" fill="var(--jinmao-light)" opacity=".22"/>
+        <use href="#terraces" fill="url(#office)"/>
+        <path d="M484 103v15m-6 21h12m-16 15h20m-24 16h28m-33 17h38m-43 20h48m-52 19h56" stroke="var(--jinmao-light)" stroke-width="2.2" fill="none" filter="url(#lamp-halo)"/>
+      </g>
+    </g>
+    <g id="shanghai-tower" clip-path="url(#twist)">
+      <use href="#twist-shell" fill="url(#glass)"/>
+      <path d="M571 25c-39 65 17 151-12 267h40V25z" fill="var(--glass-dark)" opacity=".68"/>
+      <use href="#twist-shell" fill="url(#floors)" opacity=".45"/>
+      <path d="M568 29c-34 64 20 155-11 260m17-253c-23 57 21 146-5 251" fill="none" stroke="var(--rim)" stroke-width="1.6"/>
+      <path d="M535 66h50m-53 36h55m-58 38h61m-62 40h65m-67 43h68m-69 43h70" stroke="var(--glass-dark)" fill="none" stroke-width="2"/>
+      <g class="night-only landmark-lamps">
+        <use href="#twist-shell" fill="var(--shanghai-light)" opacity=".22"/>
+        <use href="#twist-shell" fill="url(#office)" opacity=".84"/>
+        <path d="M529 290c1-90 9-187 13-240m36 0c4 54 12 151 13 240M548 38q12-13 24 0" fill="none" stroke="var(--shanghai-light)" stroke-width="3.4" filter="url(#lamp-halo)"/>
+        <path d="M566 29c-31 72 18 157-9 256" fill="none" stroke="color-mix(in srgb, var(--shanghai-light), white 42%)" stroke-width="2.2" filter="url(#lamp-halo)"/>
+      </g>
+    </g>
+
+    <use href="#quayside" fill="var(--bank)"/><use href="#quayside" fill="url(#lit-windows)"/>
+    <path d="M0 288q140-5 280 0t250 0q108-6 190-3v12H0z" fill="var(--quay)"/>
+    <!-- The convention centre's glass globe breaks up the low riverfront. -->
+    <g fill="var(--bank)" stroke="var(--rim)" stroke-width="1">
+      <path d="M55 288v-16h81v16z"/>
+      <circle cx="76" cy="264" r="15" fill="url(#glass)"/>
+      <g fill="none"><ellipse cx="76" cy="264" rx="7.7" ry="15"/><path d="M61 264h30m-27-7q12 4 24 0m-24 14q12-4 24 0"/></g>
+      <path d="M90 270h46v4H90z"/>
+    </g>
+    <g class="night-only shore-lamps">
+      <use href="#quayside" fill="url(#office)"/>
+      <path d="M0 291h720" stroke="#ffbc81" stroke-dasharray="2 4 6 4" stroke-width="2.3" filter="url(#lamp-halo)"/>
+    </g>
+    <rect y="295" width="720" height="125" fill="url(#water)"/>
+    <g stroke="var(--wake)" fill="none" stroke-linecap="round">
+      <path d="M0 300q134-3 240 0t210 1 270-3M17 315l71-1m13-7 29-1m131 10 84-2m30 16 47-1m-413 9 38-1m44-9h31m484-6 53-2m8 11h54m-513 24 77-2m48-17 60-1m116 31 64-2m-474 16 68-2m267-19 21-1m228-14 32-1" opacity=".65"/>
+      <path class="day-only" d="M202 301h48m-42 5h33m-32 5 30 1m-19 5h17m-19 6h10m312-21 42-1m-36 6h34m-39 6 31-1m-19 7h18" stroke="var(--reflection)" stroke-width="2.8"/>
+    </g>
+    <g class="night-only" mask="url(#reflection-depth)">
+      <g mask="url(#broken-light)" class="water-lights">
+        <path d="m196 296 52 0-9 30 16 62h-57l18-59z" fill="var(--pearl-light)"/>
+        <path d="M399 295h42l-14 34 19 51h-45l10-45z" fill="var(--financial-light)"/>
+        <path d="M455 295h58l-19 37 11 42h-47l16-44z" fill="var(--jinmao-light)"/>
+        <path d="M533 295h55l-13 29 17 62h-60l17-51z" fill="var(--shanghai-light)"/>
+        <path d="M58 295h36l-7 38H65zm248 1h24l-11 30h-8zm340 0h35l-14 39h-13z" fill="#f3c587"/>
+      </g>
+    </g>
+    <g class="day-only">
+      <g class="river-traffic" fill="none">
+        <path d="M38 351q45-3 80-4m-53 9 60-6" stroke="#e9f0da" stroke-width="1.8"/>
+        <path d="M103 335h109l14-4-12 13q-4 3-16 3h-81z" fill="#355c68"/>
+        <path d="M112 341h104l-6 5h-91z" fill="#c76d51"/>
+        <path d="M116 334v-17h22v17m-21-17v-5h16v5" fill="#fff1d8"/>
+        <path d="M118 321h5m3 0h6m6 14h63" stroke="#436775" stroke-width="2"/>
+        <path d="M144 332v-9h18v9zm41 0v-9h17v9z" fill="#c17d54"/>
+        <path d="M165 332v-10h17v10z" fill="#749b91"/>
+        <path d="M149 325v6m5-6v6m16-6v6m5-6v6m15-6v6m5-6v6" stroke="#ffd6ae" opacity=".6"/>
+      </g>
+    </g>
+    <g class="night-only">
+      <g class="river-traffic cruise">
+        <ellipse cx="357" cy="352" rx="66" ry="3" fill="#f3ac89" opacity=".32"/>
+        <path d="m255 353 38-4m-57 9 48-5" stroke="#a4bcdc" fill="none" stroke-width="1.5"/>
+        <path d="M285 337h114l31-4-13 12q-6 5-18 5h-100z" fill="#1c2946"/>
+        <path d="M295 337v-10h99l15 10zm13-12v-9h67l12 9zm18-11v-7h28l9 7z" fill="#534e66"/>
+        <path d="M298 331h94m-80-11h63m-44-10h20" stroke="#ffdd9f" stroke-width="3.5" stroke-dasharray="5 2"/>
+        <path d="M291 339h117l16-3m-124-10h96m-83-11h65" fill="none" stroke="#ffb6ad" stroke-width="1.8" filter="url(#lamp-halo)"/>
+        <path d="M342 307v-8" stroke="#e1c1ab"/><circle cx="342" cy="299" r="1.6" fill="#ffba8e"/>
+      </g>
+    </g>
+    <rect width="720" height="420" fill="url(#print)" opacity=".08"/>
+
+    <!-- A cat seated on the near sill, below the skyline. -->
+    <path d="M0 388h720v32H0z" fill="var(--sill)"/>
+    <path d="M0 391h720" stroke="var(--sill-edge)" stroke-width="2"/>
+    <g class="day-only window-cat" fill="var(--cat)">
+      <ellipse cx="612" cy="387" rx="26" ry="3.5" opacity=".35"/>
+      <path d="M594 385c-4-7-2-19 2-26 2-4 5-8 5-13-3-3-4-7-3-11l-1-10 8 6c4-2 9-2 13 0l7-8 1 12c2 7-2 12-6 15-1 7 6 14 7 22 1 7-2 13-6 15z"/>
+      <path class="cat-tail" d="M620 382c16 7 31 3 32-9 1-5-1-8-4-9" fill="none" stroke="var(--cat)" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="m599 329 4 4m17 1 3-5m-22 19q3 3 6 3" fill="none" stroke="var(--fur-light)" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g class="night-only sleeping-cat" fill="var(--cat)">
+      <path d="M582 386c2-11 15-19 32-18 9 0 17 4 22 11l7-4 2-6 4 7 7 1 5-6 1 10c0 6-6 9-15 9h-58q-8 0-7-4z"/>
+      <path d="M587 382c-8 7-1 10 14 9l18-1" stroke="var(--cat)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M591 378q14-12 30-5m27 9 3 1 3-1" stroke="var(--fur-light)" fill="none" stroke-linecap="round"/>
+    </g>
+  </svg>
+    <button class="cat-hit" type="button" title="摸摸窗边的小猫" aria-label="摸摸窗边的小猫，取一张便签" aria-controls="cat-note" aria-expanded="false" hidden></button>
+  </div>
+  <div id="cat-note" class="cat-note" hidden>
+    <div><strong>窗台来信</strong><p id="cat-message" aria-live="polite"></p></div>
+    <button type="button" class="note-close" aria-label="收起便签" title="收起便签">×</button>
+  </div>
+  <div class="scene-foot">
+    <span class="day-caption">黄浦江 · 晴日货轮</span><span class="night-caption">黄浦江 · 浦江夜游</span>
+    <button class="window-shutter" type="button" hidden aria-haspopup="dialog" aria-label="窗景快门：轻点拍照，长按最多三秒留下船迹">轻点拍照 · 长按慢门</button>
+  </div>
+  <p class="shutter-error" role="status" hidden></p>
+  <dialog class="postcard-dialog" aria-labelledby="postcard-title">
+    <header><h2 id="postcard-title">窗边明信片</h2><form method="dialog"><button aria-label="关闭明信片">×</button></form></header>
+    <img class="postcard-photo" alt="">
+    <footer><span class="postcard-description"></span><a class="postcard-save" download>保存 PNG</a></footer>
+  </dialog>
+</div>
+</section>
+<section class="cv panel" id="cv"><div class="section-title"><p class="meta">PROFILE</p><h2>简历</h2></div><div class="cv-content"><h3>张耀 <span>Yao Zhang</span></h3><p>上海交通大学 · Media Lab · 硕士生</p><div class="roles"><span>图像与多模态数据压缩</span><span>图像与视频增强</span></div></div></section>
+<section class="brief" id="brief"><div class="section-heading"><div class="section-title"><p class="meta">MORNING BRIEF</p><h2>早报档案</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜日期、论文或主题" aria-label="搜索早报"></label></div>
+<p class="section-note">现存两条建站时留存的早报样例。展开可读原摘记和根据论文摘要补写的笔记。</p>
+<div id="issues">
+  <details data-key="2026-12-01 压缩 熵 码长 OpenHarmony 科技新闻 无损 图像 RGB">
+    <summary><time datetime="2026-12-01">12.01</time><div><strong>熵不变，为什么换种表示就能少用一些比特？</strong><span>无损图像压缩 · 科技新闻</span></div></summary>
+    <div class="issue">
+      <p>论文讨论可逆变换如何在不改变总熵的前提下，改变有限概率模型的编码成本。</p>
+      <p>科技新闻线索：OpenHarmony 开源生态的新进展。<a href="https://www.openharmony.cn/">项目官网</a></p>
+      <div class="brief-source-note">
+        <h3>论文补记</h3>
+        <p>作者先编码一张低分辨率底图，再逐组编码相对于底图的残差。解码下一组时，已经还原的像素可以帮助预测它。在同一底图、分组和训练设置下，256 张开发集图像改用颜色残差表示后，完整文件码率比直接预测 RGB 低了 8.71%，每个像素仍能精确还原。</p>
+        <p lang="en"><a href="https://arxiv.org/abs/2611.37312">Entropy Is Invariant, Codelength Is Not: Representation and Conditional Factorization in Neural Lossless Image Compression</a></p>
+        <p class="brief-citation">ZiGuang Li 等 · arXiv:2611.37312 · 2026-11-27 提交</p>
+      </div>
+    </div>
+  </details>
+  <details data-key="2026-11-30 图像增强 超分 高光谱 自监督 配准 SHARPnP RGB HSI">
+    <summary><time datetime="2026-11-30">11.30</time><div><strong>一张低质图，能恢复到什么程度？</strong><span>高光谱超分辨率 · 多相机配准</span></div></summary>
+    <div class="issue">
+      <p>读真实图像超分论文时，可以分开看两件事：细节是否看起来更像真的，以及它是否更接近原图。</p>
+      <div class="brief-source-note">
+        <h3>论文补记</h3>
+        <p>两台相机各有所长：RGB 相机拍得清楚，高光谱相机看得到更多波段，但两幅图有噪声，位置也对不齐。SHARPnP 利用没有干净参考图的观测来学习配准，再融合两路测量。作者在真实快照数据上重建了覆盖可见光和近红外的 51 个波段。</p>
+        <p lang="en"><a href="https://arxiv.org/abs/2611.33032">SHARPnP: Self-Supervised and Plug-and-Play Hyperspectral Super-Resolution from Real Noisy Unaligned Camera Measurements</a></p>
+        <p class="brief-citation">Mohamad Jouni 等 · arXiv:2611.33032 · 2026-11-24 提交</p>
+      </div>
+    </div>
+  </details>
+</div><p id="empty" role="status" hidden>没有匹配的早报，换个关键词试试。</p></section>
+<div class="notebooks" aria-label="个人记录"><section class="notebook books" id="books">
+  <div class="section-title"><p class="meta">BOOKSHELF</p><h2>书架</h2></div>
+  <div class="shelf-pair">
+    <article class="shelf-item">
+      <a class="book-card" href="https://book.douban.com/reading/33458747/">
+        <span class="book-cover" aria-hidden="true"><span lang="en">SAPIENS</span><b>人类简史</b><i></i></span>
+        <span class="book-info">
+          <strong>人类简史</strong><span class="book-subtitle">从动物到上帝</span>
+          <span class="book-byline">尤瓦尔·赫拉利 著<br>林俊宏 译 · 中信出版社</span>
+          <span class="book-read">免费试读第一章 · 豆瓣读书</span>
+        </span>
+      </a>
+      <button type="button" class="shelf-play" aria-controls="history-game" aria-expanded="false" hidden>玩「三件事的先后」</button>
+    </article>
+    <article class="shelf-item">
+      <a class="book-card" href="https://read.douban.com/reader/ebook/630087618/?from=book">
+        <span class="book-cover world-cover" aria-hidden="true"><span lang="en">BRAVE<br>NEW WORLD</span><b>美丽新世界</b><i></i></span>
+        <span class="book-info">
+          <strong>美丽新世界</strong><span class="book-subtitle" lang="en">Brave New World</span>
+          <span class="book-byline">阿道司·赫胥黎 著<br>张晖 译 · 江苏凤凰文艺出版社</span>
+          <span class="book-read">免费试读开篇 · 豆瓣阅读</span>
+        </span>
+      </a>
+      <button type="button" class="shelf-play" aria-controls="broadcast-game" aria-expanded="false" hidden>玩「今晚由你播音」</button>
+    </article>
+  </div>
+  <section class="shelf-game" id="history-game" aria-labelledby="history-title" hidden>
+    <div class="shelf-game-head"><h3 id="history-title" tabindex="-1">三件事的先后</h3><button type="button" class="shelf-close" aria-label="收起历史排序游戏">收起</button></div>
+    <p class="game-instruction">从早到晚排好三张卡。拖动一张到另一张上，或依次点两张来交换。</p>
+    <ol class="history-cards" aria-label="你的时间顺序"></ol>
+    <p class="game-status" role="status"></p>
+    <div class="history-answer" hidden><ol class="answer-line"></ol><p class="history-gap"></p></div>
+    <button type="button" class="shelf-action" id="history-submit">揭晓年代</button>
+  </section>
+  <section class="shelf-game broadcast-game" id="broadcast-game" aria-labelledby="broadcast-title" hidden>
+    <div class="shelf-game-head"><h3 id="broadcast-title" tabindex="-1">今晚由你播音</h3><button type="button" class="shelf-close" aria-label="收起广播故事">收起</button></div>
+    <p class="game-instruction">以《美丽新世界》为灵感的原创短篇。两次选择，决定这座城今晚听见什么。</p>
+    <div class="radio-script">
+      <h4 class="radio-time" tabindex="-1"></h4>
+      <p class="radio-prompt"></p>
+      <div class="radio-choices"></div>
+    </div>
+  </section>
+</section>
+<section class="notebook essays" id="essays"><div class="section-title"><p class="meta">NOTES</p><h2>随笔</h2></div><p>不赶论文进度的时候，也写点别的。</p><span class="unwritten">还没写第一篇</span><svg viewBox="0 0 110 84" aria-hidden="true"><path d="M22 20h54v50H22zM32 34h27M32 44h19M70 52l24-26 6 6-26 25-9 3z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></section></div>
+<section id="play" aria-labelledby="play-title">
+  <div class="section-title"><p class="meta">PLAYGROUND</p><h2 id="play-title">游乐场</h2></div>
+  <div class="play-list">
+    <a class="play-card" href="#scene"><img src="./assets/postcard-cover.webp" class="play-cover" alt="" loading="lazy"><span class="play-copy"><strong>浦江慢门</strong><small>去窗边按下快门，把船灯留在明信片上。</small></span></a>
+    <a class="play-card" href="./shanghai-quiz.html"><img src="./assets/quiz-cover.png" class="play-cover" alt="" loading="lazy"><span class="play-copy"><strong>像素里的上海</strong><small>从 8 × 8 个像素，认出一张上海照片。</small></span></a>
+    <a class="play-card" href="./pixel-fax.html"><img src="./assets/fax-cover.png" class="play-cover" alt="" loading="lazy"><span class="play-copy"><strong>像素传真机</strong><small>画一枚黑白邮票，寄给一个朋友。</small></span></a>
+  </div>
+</section>
+</main><footer class="shell"><span>张耀的个人网站</span><div class="footer-links"><button type="button" id="opening-replay" hidden>重播开场</button><a href="#main">回到顶部</a></div></footer>
+</body></html>

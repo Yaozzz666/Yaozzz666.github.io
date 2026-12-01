@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="在 16 × 16 的格纸上画一张黑白像素画，用一条链接寄给朋友。">
+  <title>像素传真机 · 张耀</title>
+  <script>
+    try {
+      if (localStorage.getItem("yao-site-theme") === "night") {
+        document.documentElement.dataset.theme = "night";
+        document.querySelector('meta[name="theme-color"]').content = "#11182c";
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./pixel-fax.css">
+  <script defer src="./pixel-fax.js"></script>
+</head>
+<body class="fax-page">
+  <header class="fax-header">
+    <a class="brand" href="./index.html">张耀 <span class="brand-en">YAO ZHANG</span></a>
+    <a href="./index.html#play">返回游乐场</a>
+  </header>
+  <main class="fax-main">
+    <h1>像素传真机</h1>
+    <p class="fax-lead">一张黑白像素画，装进一条链接里寄出去。</p>
+    <noscript>开启 JavaScript 即可使用画纸。</noscript>
+    <div class="fax-layout">
+      <section class="fax-housing" aria-label="传真画纸">
+        <div class="fax-sheet">
+          <div class="fax-caption"><span id="paper-label">发件稿纸</span><span>16 × 16</span></div>
+          <div id="fax-grid" role="grid" aria-label="黑白像素画纸" aria-multiselectable="true" aria-describedby="draw-tip"></div>
+        </div>
+      </section>
+      <section class="fax-controls" aria-labelledby="controls-title">
+        <h2 id="controls-title">画一张传真</h2>
+        <div id="edit-controls">
+          <p id="draw-tip">点按或拖动来画。用键盘时，方向键移动，空格或回车落笔。</p>
+          <div class="fax-tools" role="group" aria-label="画纸工具">
+            <button type="button" id="ink" aria-pressed="true">画笔</button>
+            <button type="button" id="rubber" aria-pressed="false">橡皮</button>
+            <button type="button" id="undo" disabled>撤销</button>
+          </div>
+          <p id="ink-count">0 / 256 格已着墨</p>
+          <button type="button" class="fax-primary" id="send" disabled>生成传真链接</button>
+        </div>
+        <div id="receive-controls" hidden>
+          <p>这张画来自发给你的链接。可以接着画，再寄回去。</p>
+          <button type="button" class="fax-primary" id="reply">回画一张</button>
+        </div>
+        <p id="fax-status" role="status"></p>
+        <div id="share-panel" hidden>
+          <label for="share-url">收件链接</label>
+          <input id="share-url" type="text" readonly>
+          <div class="fax-tools">
+            <button type="button" id="copy">复制链接</button>
+            <a id="preview" target="_blank" rel="noopener">预览收件效果</a>
+          </div>
+          <p id="local-tip" hidden>这是本机预览链接。在 GitHub Pages 上生成的链接可发给其他人。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

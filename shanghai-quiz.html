@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <title>像素里的上海 · 张耀的游乐场</title>
+  <script>try { if (localStorage.getItem("yao-site-theme") === "night") { document.documentElement.dataset.theme = "night"; document.querySelector('meta[name="theme-color"]').content = "#11182c"; } } catch {}</script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./play.css">
+  <script defer src="./shanghai-quiz.js"></script>
+</head>
+<body>
+  <a class="skip" href="#quiz">跳到猜图</a>
+  <header class="shell top"><a class="brand" href="./index.html">张耀 <span class="brand-en">YAO ZHANG</span></a><a href="./index.html#play">返回游乐场</a></header>
+  <main id="quiz" class="quiz-shell">
+    <h1>像素里的上海</h1>
+    <p class="quiz-intro">三张上海实拍，从 8 × 8 的局部开始猜。拿不准，可以多看一点细节。</p>
+    <noscript>打开浏览器的 JavaScript 即可开始猜图。</noscript>
+    <div class="quiz-game" id="round" hidden>
+      <figure class="quiz-frame">
+        <div class="quiz-photo"><canvas id="mosaic" width="8" height="8" role="img" aria-label="上海照片的像素化局部"></canvas><img id="original" alt="" hidden></div>
+        <figcaption><span id="frame-label"></span><span id="round-index"></span></figcaption>
+      </figure>
+      <section class="quiz-question" aria-labelledby="question" tabindex="-1">
+        <h2 id="question"></h2>
+        <p id="clue"></p>
+        <div class="quiz-choices" aria-label="答案选项"></div>
+        <div class="quiz-tools"><button id="more" type="button">多看一点</button><button id="reveal" type="button">直接揭晓</button></div>
+        <div id="answer" hidden>
+          <p id="story"></p>
+          <p class="photo-credit">摄影 <span id="photographer"></span> · <a id="source">原作</a> · <a id="license"></a><br>题图经缩放、局部裁切和像素化，沿用原许可。</p>
+          <button class="quiz-next" id="next" type="button"></button>
+        </div>
+      </section>
+    </div>
+    <section id="scorecard" class="quiz-score" tabindex="-1" hidden>
+      <h2>这一趟猜图结束了</h2><p id="score"></p><button class="quiz-next" id="restart" type="button">再玩一次</button>
+    </section>
+    <p class="quiz-sr" role="status" id="quiz-status"></p>
+  </main>
+</body>
+</html>
